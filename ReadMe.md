@@ -43,7 +43,7 @@ Contributing to **40+** open source projects including:
 
 - [Pollinations](https://github.com/pollinations/pollinations) - LinguaSpark App Submission
 - [PyVerse](https://github.com/UTSAVS26/PyVerse) - Waste Classification with CNN
-- [Various Projects](https://github.com/search?q=author%3AGxAditya+-user%3AGxAditya+type%3Apr) - 40+ PRs across different repositories
+- [View All Contributions](https://github.com/search?q=author%3AGxAditya+-user%3AGxAditya+type%3Apr) - Complete list of 40+ PRs
 
 </details>
 
